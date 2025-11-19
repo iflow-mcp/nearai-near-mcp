@@ -1,5 +1,5 @@
 {
-  "name": "@nearai/near-mcp",
+  "name": "@iflow-mcp/near-mcp",
   "version": "0.0.35",
   "description": "MCP server for interacting with Near Blockchain",
   "homepage": "https://github.com/near-ai/near-mcp",
